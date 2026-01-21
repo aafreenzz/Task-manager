@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Task Manager ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>🤖 Smart Task Manager</h1>
+
+  <div class="input-box">
+    <input type="text" id="taskInput" placeholder="Enter task...">
+    <button onclick="addTask()">+</button>
+  </div>
+
+  <div class="controls">
+    <select id="priority">
+      <option value="Low">Low</option>
+      <option value="Medium" selected>Medium</option>
+      <option value="High">High</option>
+    </select>
+    <input type="date" id="dueDate">
+    <select id="category">
+      <option value="Personal">Personal</option>
+      <option value="Work">Work</option>
+      <option value="Study">Study</option>
+    </select>
+  </div>
+
+  <input type="text" id="search" placeholder="Search tasks..." onkeyup="searchTask()">
+  <button id="themeToggle" onclick="toggleTheme()">🌙 Toggle Theme</button>
+
+  <ul id="taskList"></ul>
+  <div class="progress"><div id="progressBar"></div></div>
+  <p id="counter"></p>
+  <button onclick="clearCompleted()">🧹 Clear Completed Tasks</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
